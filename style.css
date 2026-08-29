@@ -1,0 +1,147 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #E6F2C3;
+}
+
+header {
+    background-color: #054204;
+    color: #C0DE7B;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode {
+    background-color: rgb(28, 48, 24);
+    color: white;
+}
+
+.dark-mode header {
+    background-color: #032d03; 
+    color: #C0DE7B;
+}
+
+.dark-mode section {
+    background-color: #3b5e2b; 
+    border-color: #79B425;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode footer {
+    background-color: #032d03;
+    color: #C0DE7B;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background-color: #2e4722;
+    color: white;
+    border-color: #79B425;
+}
+
+.dark-mode button {
+    background-color: #55A6C3;
+    color: white;
+}
+
+.dark-mode button:hover {
+    background-color: #1D6517;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,
+-50%);
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #C0DE7B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #55A6C3;
+    text-decoration: underline;
+}
+
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin: 40px auto;
+    padding: 15px;
+    background-color: #79B425;
+    border: 2px solid #1D6517;
+    box-shadow: 2px 2px 5px rgba(35, 107, 91, 0.4);
+    border-radius: 8px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea, button {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #79B425;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #55A6C3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+button:hover {
+    background-color: #1D6517;
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #054204;
+    color: #C0DE7B;
+}
+
+
+@media (max-width: 768px) {
+    header, footer {
+        text-align: left;
+        padding: 10px;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+
+}
